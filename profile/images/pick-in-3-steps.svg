@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img" aria-label="选搬瓦工 VPS 的三步" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<rect x="0" y="0" width="800" height="300" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="700" fill="#1f2328">选搬瓦工 VPS 的三步</text>
+<rect x="24" y="62" width="232" height="214" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="54" cy="92" r="14" fill="#0969da"/>
+<text x="54" y="97.5" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="78" y="98" font-size="18" font-weight="700" fill="#1f2328">先定线路</text>
+<text x="40" y="133" font-size="14" fill="#59636e">看访客在哪、什么时候用</text>
+<text x="40" y="167" font-size="14" fill="#1f2328">访客在大陆、晚上用</text>
+<text x="40" y="191" font-size="15" font-weight="700" fill="#1f2328">→ CN2 GIA</text>
+<text x="40" y="225" font-size="14" fill="#1f2328">练手、只在白天用</text>
+<text x="40" y="249" font-size="15" font-weight="700" fill="#1f2328">→ 普通线路</text>
+<path d="M261 169 H274" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M280 169 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="284" y="62" width="232" height="214" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="314" cy="92" r="14" fill="#0969da"/>
+<text x="314" y="97.5" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="338" y="98" font-size="18" font-weight="700" fill="#1f2328">再定机房</text>
+<text x="300" y="133" font-size="14" fill="#59636e">看延迟和流量</text>
+<text x="300" y="167" font-size="14" fill="#1f2328">要最低延迟</text>
+<text x="300" y="191" font-size="15" font-weight="700" fill="#1f2328">→ 香港、东京、大阪</text>
+<text x="300" y="225" font-size="14" fill="#1f2328">要大流量、价格低</text>
+<text x="300" y="249" font-size="15" font-weight="700" fill="#1f2328">→ 洛杉矶</text>
+<path d="M521 169 H534" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M540 169 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="544" y="62" width="232" height="214" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="574" cy="92" r="14" fill="#0969da"/>
+<text x="574" y="97.5" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="598" y="98" font-size="18" font-weight="700" fill="#1f2328">最后定配置</text>
+<text x="560" y="133" font-size="14" fill="#59636e">看要跑什么</text>
+<text x="560" y="167" font-size="14" fill="#1f2328">一个小网站、练手</text>
+<text x="560" y="191" font-size="15" font-weight="700" fill="#1f2328">→ 40G 档，2 GB 内存</text>
+<text x="560" y="225" font-size="14" fill="#1f2328">几个站加数据库</text>
+<text x="560" y="249" font-size="15" font-weight="700" fill="#1f2328">→ 80G 档，4 GB 内存</text>
+</svg>
