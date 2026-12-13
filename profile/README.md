@@ -1,25 +1,26 @@
 # 搬瓦工VPS：搬瓦工服务器套餐、机房、线路怎么选（附实测数据）
 
-搬瓦工VPS 先按线路选：访客在大陆、晚上用得多，选洛杉矶的 **CN2 GIA-E**（[40G 档 $89.99/季](https://www.bwg-cn88.com/9.html?f=gh-vps)，每月 2000 GB 流量）；要延迟最低，选香港或东京机房（云服务器实测约 **40 毫秒**）；只是练手，选 **KVM PROMO**（40G 档 **$52.99/半年**）。下面有在售套餐表、10 个机房的实测延迟，和一份每周核对的套餐库存数据。
+**搬瓦工VPS 按最看重的一点选：线路优先选 CN2 GIA-E，延迟优先选香港或东京，价格优先选 KVM PROMO。** 访客在大陆、晚上用得多，线路最要紧。 CN2 GIA-E 的 [40G 档 $89.99/季](https://www.bwg-cn88.com/9.html?f=gh-vps)，每月 2000 GB 流量；香港、东京云服务器实测约 40 毫秒；KVM PROMO 的 40G 档 $52.99/半年。下面有在售套餐表、10 个机房的实测延迟，和一份每周核对的套餐库存数据。
 
 **目录**：[**在售套餐和价格**](#搬瓦工vps-在售套餐和价格) · [搬瓦工是什么](#搬瓦工是什么) · [套餐数据](#套餐和库存数据怎么查) · [有哪些系列](#搬瓦工服务器有哪些系列) · [机房实测](#机房怎么选10-个机房的实测延迟) · [线路](#线路怎么选普通线路和-cn2-gia) · [配置](#配置怎么选) · [购买和付款](#怎么购买和付款) · [常见问题](#常见问题)
 
 ## 搬瓦工VPS 在售套餐和价格
 
-按用途选，三款里挑一款：
+> [!TIP]
+> **拿不准就选线路优先的 40G CN2 GIA-E：CN2 GIA 线路，晚高峰也稳，多个机房能免费换。** 价格优先选 40G KVM PROMO（年付 $99.99）；延迟优先选 40G 香港 CN2 GIA（离大陆最近）。
 
 <!-- 推荐套餐三张卡：由 businesses/bwg/github/cards.py 生成，改内容改 cards.json -->
 <table>
 <thead>
-<tr><th width="400" align="center">只是练手</th><th width="400" align="center">建站给大陆访客看 · 推荐</th><th width="400" align="center">要最低的延迟</th></tr>
+<tr><th width="400" align="center">价格优先</th><th width="400" align="center">⭐ 线路优先 · 推荐</th><th width="400" align="center">延迟优先</th></tr>
 </thead>
 <tbody>
 <tr><td align="center">40G KVM PROMO</td><td align="center"><b>40G CN2 GIA-E</b></td><td align="center">40G 香港 CN2 GIA</td></tr>
 <tr><td align="center">$52.99&nbsp;/&nbsp;半年</td><td align="center"><b>$89.99&nbsp;/&nbsp;季</b></td><td align="center">$89.99&nbsp;/&nbsp;月</td></tr>
-<tr><td align="center">2 GB 内存 · 40 GB 硬盘</td><td align="center">2 GB 内存 · 40 GB 硬盘</td><td align="center">2 GB 内存 · 40 GB 硬盘</td></tr>
-<tr><td align="center">普通线路</td><td align="center">CN2 GIA 线路，晚上也稳</td><td align="center">CN2 GIA 线路</td></tr>
-<tr><td align="center">折合每月不到 9 美元</td><td align="center">多个机房可免费换</td><td align="center">香港机房，离大陆最近</td></tr>
-<tr><td align="center"><a href="https://www.bwg-cn88.com/24.html?f=gh-vps">查看购买页</a></td><td align="center"><a href="https://www.bwg-cn88.com/9.html?f=gh-vps">查看购买页</a></td><td align="center"><a href="https://www.bwg-cn88.com/19.html?f=gh-vps">查看购买页</a></td></tr>
+<tr><td align="center">2 GB 内存 · 40 GB 硬盘</td><td align="center"><b>2 GB 内存 · 40 GB 硬盘</b></td><td align="center">2 GB 内存 · 40 GB 硬盘</td></tr>
+<tr><td align="center">普通线路 · 2 TB/月</td><td align="center"><b>CN2 GIA 线路 · 2000 GB/月</b></td><td align="center">CN2 GIA 线路 · 500 GB/月</td></tr>
+<tr><td align="center">年付 $99.99，月均 8.3 美元</td><td align="center"><b>晚高峰也稳，可免费换机房</b></td><td align="center">香港机房，离大陆最近</td></tr>
+<tr><td align="center"><a href="https://www.bwg-cn88.com/24.html?f=gh-vps">查看购买页</a></td><td align="center"><b><a href="https://www.bwg-cn88.com/9.html?f=gh-vps">👉 查看购买页</a></b></td><td align="center"><a href="https://www.bwg-cn88.com/19.html?f=gh-vps">查看购买页</a></td></tr>
 </tbody>
 </table>
 
@@ -27,7 +28,7 @@
 
 ## 搬瓦工是什么
 
-搬瓦工是 BandwagonHost 的中文叫法，加拿大 IT7 Networks 公司旗下的 VPS 品牌，卖的是 KVM 架构、有 root 权限的 Linux 服务器。买之前知道这四点就够了：
+**搬瓦工是 BandwagonHost 的中文叫法，加拿大 IT7 Networks 公司旗下的 VPS 品牌，卖的是 KVM 架构、有 root 权限的 Linux 服务器。** 买之前知道这四点就够了：
 
 - **在售 8 个系列、51 个档位**，从 2 GB 内存到 64 GB 内存都有。
 - **每台都带 KiwiVM 面板**：重装系统、快照备份、换机房，都在网页上点，不用敲命令。
@@ -40,7 +41,7 @@
 
 ## 套餐和库存数据怎么查
 
-搬瓦工的套餐多、库存常变，我们把每个套餐的配置、四种付款周期的价格和库存状态整理成了表格文件，每周核对一次，放在这个组织的仓库里：
+**每个套餐的配置、四种付款周期的价格和库存，都整理在仓库的表格里，每周核对一次。** 搬瓦工的套餐多、库存常变，直接筛表比一页页翻购买页快：
 
 **[bandwagonhost-plans-data](https://github.com/bandwagonhost-vps-guide/bandwagonhost-plans-data)**：`plans.csv` 和 `plans.json` 两种格式，67 个套餐，可以直接筛选、排序。
 
@@ -67,7 +68,7 @@ $899.99  40G 香港 CN2 GIA  500 GB
 
 ## 搬瓦工服务器有哪些系列
 
-搬瓦工服务器按机房和线路分成 8 个系列，同一个系列里再按硬盘大小分档（40G、80G、160G……）。
+**搬瓦工服务器分 8 个系列，区别在机房和线路；先定系列，再按硬盘大小挑档位（40G、80G、160G……）。**
 
 <table>
 <thead>
@@ -89,9 +90,9 @@ $899.99  40G 香港 CN2 GIA  500 GB
 
 ## 机房怎么选：10 个机房的实测延迟
 
-香港、东京机房到大陆的延迟在 **35–40 毫秒**，洛杉矶各机房在 **137–140 毫秒**，10 个机房都没有丢包。这是 2026 年在云服务器上对每个机房的公开测试地址各 ping 20 次的结果：
+**香港、东京到大陆约 40 毫秒，洛杉矶约 140 毫秒；除弗里蒙特丢包 15% 外都没有丢包。** 这是 2026 年在云服务器上对每个机房的公开测试地址各 ping 6 次（有丢包的加测 20 次）的结果：
 
-<img src="images/latency-10dc.svg" alt="云服务器实测到搬瓦工 10 个机房的平均延迟，香港 35 毫秒最低，温哥华 CABC1 186 毫秒最高" width="100%">
+<img src="images/latency-10dc.svg" alt="云服务器实测到搬瓦工 10 个机房的平均延迟，香港、东京 37 毫秒最低，温哥华 CABC1 186 毫秒最高" width="100%">
 
 *图：云服务器实测到 10 个机房的平均延迟（毫秒）。数字和下面的表一样。*
 
@@ -100,15 +101,15 @@ $899.99  40G 香港 CN2 GIA  500 GB
 <tr><th width="191" align="center">机房</th><th width="328" align="center">位置</th><th width="269" align="center">平均延迟</th><th width="162" align="center">丢包</th></tr>
 </thead>
 <tbody>
-<tr><td align="center">HK3</td><td align="center">香港</td><td align="center">35 ms</td><td align="center">0%</td></tr>
+<tr><td align="center">HK3</td><td align="center">香港</td><td align="center">37 ms</td><td align="center">0%</td></tr>
 <tr><td align="center">JPTY1</td><td align="center">东京</td><td align="center">37 ms</td><td align="center">0%</td></tr>
 <tr><td align="center">DC39</td><td align="center">东京</td><td align="center">40 ms</td><td align="center">0%</td></tr>
-<tr><td align="center">DC6</td><td align="center">洛杉矶</td><td align="center">137 ms</td><td align="center">0%</td></tr>
-<tr><td align="center">DC1</td><td align="center">洛杉矶</td><td align="center">137 ms</td><td align="center">0%</td></tr>
-<tr><td align="center">DC5</td><td align="center">洛杉矶</td><td align="center">139 ms</td><td align="center">0%</td></tr>
-<tr><td align="center">FMT</td><td align="center">弗里蒙特</td><td align="center">140 ms</td><td align="center">0%</td></tr>
+<tr><td align="center">DC6</td><td align="center">洛杉矶</td><td align="center">138 ms</td><td align="center">0%</td></tr>
+<tr><td align="center">DC1</td><td align="center">洛杉矶</td><td align="center">138 ms</td><td align="center">0%</td></tr>
+<tr><td align="center">DC5</td><td align="center">洛杉矶</td><td align="center">141 ms</td><td align="center">0%</td></tr>
+<tr><td align="center">FMT</td><td align="center">弗里蒙特</td><td align="center">144 ms</td><td align="center">15%</td></tr>
 <tr><td align="center">EUNL1</td><td align="center">阿姆斯特丹</td><td align="center">146 ms</td><td align="center">0%</td></tr>
-<tr><td align="center">CABC6</td><td align="center">温哥华</td><td align="center">157 ms</td><td align="center">0%</td></tr>
+<tr><td align="center">CABC6</td><td align="center">温哥华</td><td align="center">158 ms</td><td align="center">0%</td></tr>
 <tr><td align="center">CABC1</td><td align="center">温哥华</td><td align="center">186 ms</td><td align="center">0%</td></tr>
 </tbody>
 </table>
@@ -123,7 +124,7 @@ $899.99  40G 香港 CN2 GIA  500 GB
 
 ## 线路怎么选：普通线路和 CN2 GIA
 
-线路决定晚高峰卡不卡。搬瓦工的线路主要分三类：
+**线路决定晚高峰卡不卡：访客在大陆、晚上用得多选 CN2 GIA，只在白天用或访客不在大陆，普通线路就够。** 搬瓦工的线路主要分三类：
 
 <table>
 <thead>
@@ -140,7 +141,7 @@ CN2 GIA 是中国电信的精品线路，白天和普通线路差别不大，差
 
 ## 配置怎么选
 
-先买够用的最小档，不够再升。同一个系列里档位越大，内存、硬盘、流量一起加：
+**先买够用的最小档，不够再升，升级只补差价。** 同一个系列里档位越大，内存、硬盘、流量一起加：
 
 <table>
 <thead>
@@ -157,6 +158,8 @@ CN2 GIA 是中国电信的精品线路，白天和普通线路差别不大，差
 
 ## 怎么购买和付款
 
+**下单四步，支付宝、银联、PayPal、信用卡都能付。**
+
 1. 在[在售套餐表](#搬瓦工vps-在售套餐和价格)里点“查看购买页”，选付款周期；有的套餐还能选机房。
 2. 点 Add to Cart，再点 Checkout，填邮箱和账单信息注册账户。
 3. 付款方式选支付宝、银联、PayPal 或信用卡。
@@ -168,25 +171,25 @@ CN2 GIA 是中国电信的精品线路，白天和普通线路差别不大，差
 
 ### 搬瓦工VPS 选哪个套餐？
 
-按用途对号入座：访客在大陆、晚上用得多，选 40G CN2 GIA-E；要最低延迟，选香港或东京；预算有限又想要亚洲机房，选大阪；只是练手，选 40G KVM PROMO。8 个系列的入门价见[系列表](#搬瓦工服务器有哪些系列)。
+**看最看重哪一点：线路优先选 40G CN2 GIA-E，延迟优先选香港或东京，价格优先选 40G KVM PROMO。** 访客在大陆、晚上用得多，线路最要紧；预算有限又想要亚洲机房，选大阪。8 个系列的入门价见[系列表](#搬瓦工服务器有哪些系列)。
 
 ### 搬瓦工服务器能退款吗？
 
-能。新订单下单 30 天内可以申请退款，要同时满足官方服务条款里的几个条件，比如账户没有欠费、没有发起过支付争议；续费的订单不能退。
+**能，新订单下单 30 天内可以申请退款。** 要同时满足官方服务条款里的几个条件，比如账户没有欠费、没有发起过支付争议；续费的订单不能退。
 
 > [!WARNING]
 > 退款会取消账户下的全部服务，不只是想退的那一台。账户里还有别的服务器在用，先想清楚再申请。
 
 ### 买了以后能换机房、升级套餐吗？
 
-都能。换机房在 KiwiVM 面板里操作，免费，换完 IP 会变。升级套餐在客户区自己操作，不用发工单，没用完的时间会折成钱抵掉，只补差价。
+**都能，都是自己在后台操作。** 换机房在 KiwiVM 面板里操作，免费，换完 IP 会变。升级套餐在客户区自己操作，不用发工单，没用完的时间会折成钱抵掉，只补差价。
 
 ### 20G 的入门套餐还能买到吗？
 
-现在买不到。KVM PROMO、CN2 GIA-E、ECOMMERCE SLA、迪拜四个系列的 20G 档都是缺货状态。数据仓库每周核对库存，补货了 `plans.csv` 里的状态会变成“在售”。
+**现在买不到。** KVM PROMO、CN2 GIA-E、ECOMMERCE SLA、迪拜四个系列的 20G 档都是缺货状态。数据仓库每周核对库存，补货了 `plans.csv` 里的状态会变成“在售”。
 
 ### 搬瓦工VPS 能用来建站吗？
 
-能。每台都有独立 IP 和 root 权限，可以装宝塔面板、Docker，或者直接配 Nginx。从登录到建站的步骤见 [搬瓦工教程目录](https://www.bwhguide.com/tutorials/)。
+**能。** 每台都有独立 IP 和 root 权限，可以装宝塔面板、Docker，或者直接配 Nginx。从登录到建站的步骤见 [搬瓦工教程目录](https://www.bwhguide.com/tutorials/)。
 
 [回到在售套餐和价格](#搬瓦工vps-在售套餐和价格)

@@ -13,8 +13,8 @@
 <line x1="720" y1="86" x2="720" y2="392" stroke="#d1d9e0"/>
 <text x="720" y="412" font-size="14" text-anchor="middle" fill="#59636e">200</text>
 <text x="178" y="112" font-size="15" text-anchor="end" fill="#1f2328">香港 HK3</text>
-<path d="M190 99 H278.75 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
-<text x="290.75" y="112" font-size="15" font-weight="700" fill="#1f2328">35</text>
+<path d="M190 99 H284.05 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
+<text x="296.05" y="112" font-size="15" font-weight="700" fill="#1f2328">37</text>
 <text x="178" y="142" font-size="15" text-anchor="end" fill="#1f2328">东京 JPTY1</text>
 <path d="M190 129 H284.05 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
 <text x="296.05" y="142" font-size="15" font-weight="700" fill="#1f2328">37</text>
@@ -22,23 +22,23 @@
 <path d="M190 159 H292 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
 <text x="304" y="172" font-size="15" font-weight="700" fill="#1f2328">40</text>
 <text x="178" y="202" font-size="15" text-anchor="end" fill="#1f2328">洛杉矶 DC6</text>
-<path d="M190 189 H549.05 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
-<text x="561.05" y="202" font-size="15" font-weight="700" fill="#1f2328">137</text>
+<path d="M190 189 H551.7 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
+<text x="563.7" y="202" font-size="15" font-weight="700" fill="#1f2328">138</text>
 <text x="178" y="232" font-size="15" text-anchor="end" fill="#1f2328">洛杉矶 DC1</text>
-<path d="M190 219 H549.05 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
-<text x="561.05" y="232" font-size="15" font-weight="700" fill="#1f2328">137</text>
+<path d="M190 219 H551.7 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
+<text x="563.7" y="232" font-size="15" font-weight="700" fill="#1f2328">138</text>
 <text x="178" y="262" font-size="15" text-anchor="end" fill="#1f2328">洛杉矶 DC5</text>
-<path d="M190 249 H554.35 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
-<text x="566.35" y="262" font-size="15" font-weight="700" fill="#1f2328">139</text>
+<path d="M190 249 H559.65 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
+<text x="571.65" y="262" font-size="15" font-weight="700" fill="#1f2328">141</text>
 <text x="178" y="292" font-size="15" text-anchor="end" fill="#1f2328">弗里蒙特 FMT</text>
-<path d="M190 279 H557 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
-<text x="569" y="292" font-size="15" font-weight="700" fill="#1f2328">140</text>
+<path d="M190 279 H567.6 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
+<text x="579.6" y="292" font-size="15" font-weight="700" fill="#1f2328">144</text>
 <text x="178" y="322" font-size="15" text-anchor="end" fill="#1f2328">阿姆斯特丹 EUNL1</text>
 <path d="M190 309 H572.9 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
 <text x="584.9" y="322" font-size="15" font-weight="700" fill="#1f2328">146</text>
 <text x="178" y="352" font-size="15" text-anchor="end" fill="#1f2328">温哥华 CABC6</text>
-<path d="M190 339 H602.05 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
-<text x="614.05" y="352" font-size="15" font-weight="700" fill="#1f2328">157</text>
+<path d="M190 339 H604.7 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
+<text x="616.7" y="352" font-size="15" font-weight="700" fill="#1f2328">158</text>
 <text x="178" y="382" font-size="15" text-anchor="end" fill="#1f2328">温哥华 CABC1</text>
 <path d="M190 369 H678.9 a4 4 0 0 1 4 4 v8 a4 4 0 0 1 -4 4 H190 z" fill="#3b82c4"/>
 <text x="690.9" y="382" font-size="15" font-weight="700" fill="#1f2328">186</text>
