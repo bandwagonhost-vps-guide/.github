@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" role="img" aria-label="云服务器实测：到搬瓦工 10 个机房的平均延迟" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
 <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
 <text x="24" y="38" font-size="20" font-weight="700" fill="#1f2328">云服务器实测：到搬瓦工 10 个机房的平均延迟</text>
-<text x="24" y="62" font-size="14" fill="#59636e">单位毫秒，越短越好。每个机房 ping 20 次，10 个机房丢包都是 0%</text>
+<text x="24" y="62" font-size="14" fill="#59636e">单位毫秒，越短越好。每个机房 ping 6 次，有丢包的加测 20 次；弗里蒙特丢包 15%，其余 0%</text>
 <line x1="190" y1="86" x2="190" y2="392" stroke="#59636e"/>
 <text x="190" y="412" font-size="14" text-anchor="middle" fill="#59636e">0</text>
 <line x1="322.5" y1="86" x2="322.5" y2="392" stroke="#d1d9e0"/>
